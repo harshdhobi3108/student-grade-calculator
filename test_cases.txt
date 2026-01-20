@@ -1,0 +1,20 @@
+Input: 95
+Output: Grade A – Excellent work!
+
+Input: 82
+Output: Grade B – Very Good!
+
+Input: 74
+Output: Grade C – Good job!
+
+Input: 65
+Output: Grade D – Improvement needed
+
+Input: 40
+Output: Grade F – Try again
+
+Input: -5
+Output: Invalid input
+
+Input: abc
+Output: Enter numbers only
